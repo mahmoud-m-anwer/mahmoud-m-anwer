@@ -1,4 +1,4 @@
-# Hi, I'm Mahmoud Mohamed Anwer 👋
+# Hi, I'm Mahmoud Mohamed Anwer 
 
 **Junior Software Developer | .NET (ASP.NET Core MVC, EF Core, SQL Server) & Angular**  
 ICT Student at **New Cairo Technological University** · **Giza, Egypt** · **[Live Portfolio](https://mahmoud-m-anwer.github.io/PortfolioWebsite/)**
