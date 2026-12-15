@@ -1,7 +1,7 @@
 # Hi, I'm Mahmoud Mohamed Anwer 👋
 
 **Junior Software Developer | .NET (ASP.NET Core MVC, EF Core, SQL Server) & Angular**  
-ICT Student at **New Cairo Technological University** · **Giza, Egypt** · **[Live Portfolio](https://mahmoud20040.github.io/PortfolioWebsite/)**
+ICT Student at **New Cairo Technological University** · **Giza, Egypt** · **[Live Portfolio](https://mahmoud-m-anwer.github.io/PortfolioWebsite/)**
 
 I build relational backend web apps in **.NET**, responsive single-page applications in **Angular**, Windows desktop tools, Android apps, and embedded hardware systems — backed by 200+ hours of hands-on **ITI** training.
 
@@ -20,15 +20,15 @@ I build relational backend web apps in **.NET**, responsive single-page applicat
 
 | Project | Stack | Highlights |
 |---|---|---|
-| **[Clinic-Management-ASPNET-MVC](https://github.com/mahmoud20040/Clinic-Management-ASPNET-MVC)** | ASP.NET Core MVC (.NET 10), EF Core, SQL Server, Bootstrap | Full CRUD system for Departments, Doctors, Patients, and Treatments with relational models and validation |
-| **[Employee-Project-Management-EF](https://github.com/mahmoud20040/Employee-Project-Management-EF)** | C# (.NET 10), EF Core, SQLite, Code-First Migrations | Console management system demonstrating Fluent API 1:N and Many-to-Many (`EmployeeProject`) relationships |
-| **[PhoneBridge (NEXLINK)](https://github.com/mahmoud20040/PhoneBridge)** | .NET 10 WPF, Kotlin Jetpack Compose, Mutual TLS 1.3 | Local-first Android-to-Windows pairing, notifications, SMS, calls, and chunked TLS file transfers |
-| **[SmartFileOrganizer](https://github.com/mahmoud20040/SmartFileOrganizer)** | C#, .NET 10, WPF (MVVM), SQLite | Safety-first file organization & cleanup desktop app with live previews, undo history, and EN/AR UI |
-| **[CineVerse-website](https://github.com/mahmoud20040/CineVerse-website)** | Angular 20, TypeScript, RxJS, TMDB API | Movie, series & anime discovery SPA with search, category filters, sorting, and `localStorage` favorites |
-| **[PortfolioWebsite](https://github.com/mahmoud20040/PortfolioWebsite)** | Angular 20, TypeScript, GitHub Pages | Personal engineering portfolio ([live site](https://mahmoud20040.github.io/PortfolioWebsite/)) with filterable projects, certifications & CV |
-| **[Safi](https://github.com/mahmoud20040/Safi)** | .NET 10 WPF, FFmpeg, AI Audio Separation | Offline speech/music separation desktop app with Arabic RTL & English interface |
-| **[Encrypto-Android](https://github.com/mahmoud20040/Encrypto-Android)** | Java, Android SDK, Material Design | Native Android cryptography app supporting Caesar, Vigenère, and Substitution ciphers & breaking |
-| **[Embedded-Systems-IoT-Projects](https://github.com/mahmoud20040/Embedded-Systems-IoT-Projects)** | Embedded C (PIC16F877A), Arduino, Proteus, UART | Optical RPM/RPS tachometer with PWM control & Proteus schematic + Bluetooth Arduino car & Processing GUI |
+| **[Clinic-Management-ASPNET-MVC](https://github.com/mahmoud-m-anwer/Clinic-Management-ASPNET-MVC)** | ASP.NET Core MVC (.NET 10), EF Core, SQL Server, Bootstrap | Full CRUD system for Departments, Doctors, Patients, and Treatments with relational models and validation |
+| **[Employee-Project-Management-EF](https://github.com/mahmoud-m-anwer/Employee-Project-Management-EF)** | C# (.NET 10), EF Core, SQLite, Code-First Migrations | Console management system demonstrating Fluent API 1:N and Many-to-Many (`EmployeeProject`) relationships |
+| **[PhoneBridge (NEXLINK)](https://github.com/mahmoud-m-anwer/PhoneBridge)** | .NET 10 WPF, Kotlin Jetpack Compose, Mutual TLS 1.3 | Local-first Android-to-Windows pairing, notifications, SMS, calls, and chunked TLS file transfers |
+| **[SmartFileOrganizer](https://github.com/mahmoud-m-anwer/SmartFileOrganizer)** | C#, .NET 10, WPF (MVVM), SQLite | Safety-first file organization & cleanup desktop app with live previews, undo history, and EN/AR UI |
+| **[CineVerse-website](https://github.com/mahmoud-m-anwer/CineVerse-website)** | Angular 20, TypeScript, RxJS, TMDB API | Movie, series & anime discovery SPA with search, category filters, sorting, and `localStorage` favorites |
+| **[PortfolioWebsite](https://github.com/mahmoud-m-anwer/PortfolioWebsite)** | Angular 20, TypeScript, GitHub Pages | Personal engineering portfolio ([live site](https://mahmoud-m-anwer.github.io/PortfolioWebsite/)) with filterable projects, certifications & CV |
+| **[Safi](https://github.com/mahmoud-m-anwer/Safi)** | .NET 10 WPF, FFmpeg, AI Audio Separation | Offline speech/music separation desktop app with Arabic RTL & English interface |
+| **[Encrypto-Android](https://github.com/mahmoud-m-anwer/Encrypto-Android)** | Java, Android SDK, Material Design | Native Android cryptography app supporting Caesar, Vigenère, and Substitution ciphers & breaking |
+| **[Embedded-Systems-IoT-Projects](https://github.com/mahmoud-m-anwer/Embedded-Systems-IoT-Projects)** | Embedded C (PIC16F877A), Arduino, Proteus, UART | Optical RPM/RPS tachometer with PWM control & Proteus schematic + Bluetooth Arduino car & Processing GUI |
 | **[SkillAble](https://github.com/Ahmed-Adham03/skillable-app)** *(Contributor)* | React, Python, FastAPI | Collaborative career empowerment & course platform |
 
 ---
@@ -47,6 +47,6 @@ I build relational backend web apps in **.NET**, responsive single-page applicat
 
 ## Connect
 
-- **Portfolio:** [mahmoud20040.github.io/PortfolioWebsite](https://mahmoud20040.github.io/PortfolioWebsite/)
+- **Portfolio:** [mahmoud-m-anwer.github.io/PortfolioWebsite](https://mahmoud-m-anwer.github.io/PortfolioWebsite/)
 - **LinkedIn:** [linkedin.com/in/mahmoud-mohamed-145816294](https://www.linkedin.com/in/mahmoud-mohamed-145816294)
 - **Email:** mahmoud.m2022m@gmail.com
